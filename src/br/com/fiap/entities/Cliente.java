@@ -5,6 +5,7 @@ public class Cliente {
     private String cpf;
     private int idade;
     private double altura;
+    private Endereco endereco;
 
     //Getter Setter - Nome
     public void setNome(String nome) {
@@ -44,5 +45,15 @@ public class Cliente {
         System.out.println("CPF: " + getCpf() );
         System.out.println("Idade: " + getIdade());
         System.out.println("Altura: " + getAltura());
+    }
+
+    @Override
+    public String toString() {
+        return "Cliente{" +
+                "nome='" + nome + '\'' +
+                ", cpf='" + cpf + '\'' +
+                ", idade=" + idade +
+                ", altura=" + altura +
+                '}';
     }
 }
